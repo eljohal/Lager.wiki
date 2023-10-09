@@ -1,4 +1,3 @@
-kleines Java Programm, welches eine Übersicht über den Lagerbestand liefert.
+kleine Java Anwendung, welches eine Übersicht über den Lagerbestand liefert und über CSV Export/Import die Initialisierung und den Upload von Fahrzeugteilen auf Ebay mit Afterbuy als Schnittstelle erleichtert und beschleunigt.
 Anbindung über MySQL Datenbank.
-To Do:
-Schnittstelle zu Ebay
+Status: Anwendung ist aktuell in der Testphase. Ausführliche Dokumentation zur Installation und Nutzung folgen...
